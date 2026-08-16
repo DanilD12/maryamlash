@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lashes by Maryam | Наращивание ресниц</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Подключение библиотеки анимаций AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Твой файл стилей -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Подключение профессиональных иконок Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+<body>
+
+    <!-- Навигация -->
+    <header class="header">
+        <a href="#" class="logo">MaryamLash</a>
+        
+        <!-- Меню ссылок (добавили ID) -->
+        <nav class="nav-links" id="nav-links">
+            <a href="#about">Обо мне</a>
+            <a href="#services">Прайс</a>
+            <a href="#portfolio">Портфолио</a>
+            <a href="#courses">Обучение</a>
+            <a href="#contacts">Контакты</a>
+            <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary mobile-only-btn" target="_blank">Записаться</a>
+        </nav>
+
+        <div class="header-actions">
+            <!-- Кнопка записи для десктопа (скроется на мобильных) -->
+            <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary nav-btn" target="_blank">Записаться</a>
+            
+            <!-- Кнопка Гамбургера (3 полоски) -->
+            <button class="hamburger" id="hamburger" aria-label="Открыть меню">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero Section) -->
+    <section class="hero">
+        <!-- Декоративный анимированный круг на фоне -->
+        <div class="bg-shape"></div>
+        
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <h1>Идеальный взгляд <br><span>без туши на 6 недель</span></h1>
+            <p>Профессиональное наращивание ресниц и обучение мастеров с нуля. Индивидуальный подход к твоей анатомии глаз.</p>
+            
+            <div class="hero-buttons">
+                <!-- Ссылка на DIKIDI -->
+                <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary" target="_blank">Онлайн-запись</a>
+                <a href="#courses" class="btn-secondary">Стать мастером</a>
+            </div>
+        </div>
+
+        <div class="hero-image" data-aos="fade-left" data-aos-duration="1200">
+            <!-- Заглушка для фото мастера или красивого глаза -->
+            <img src="images/marya.jpg" alt="Наращивание ресниц MaryamLash">
+        </div>
+    </section>
+    
+    <!-- Блок Обо мне (About Me) -->
+    <section id="about" class="about">
+        <div class="about-container">
+            
+            <!-- Левая колонка: Фото мастера в процессе или портрет -->
+            <div class="about-image" data-aos="fade-right">
+                <!-- Замени на реальное фото процесса работы, например images/about-work.jpg -->
+                <img src="images/marya.png" alt="Мастер Марьям за работой">
+                <div class="experience-badge">
+                    <span>5+ лет</span>
+                    <p>Опыта работы</p>
+                </div>
+            </div>
+
+            <!-- Правая колонка: Текст и цифры -->
+            <div class="about-content" data-aos="fade-left">
+                <span class="sub-title">О мастере</span>
+                <h2>Привет, я Марьям — <br><span>твой lash-мейкер</span></h2>
+                
+                <p class="about-text">
+                    Я верю, что наращивание ресниц — это не просто процедура, а искусство, способное подчеркнуть твою индивидуальность и сделать взгляд магнетическим.
+                </p>
+                
+                <p class="about-text">
+                    В своей работе я использую только премиальные, гипоаллергенные материалы и стерильные инструменты. Каждое моделирование подбираю индивидуально под твою форму глаз, учитывая направление роста ресниц и их состояние.
+                </p>
+
+                <!-- Статистика / Достижения -->
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>1000+</h3>
+                        <p>Довольных клиентов</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10</h3>
+                        <p>Дипломов и курсов</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Безопасность и стерильность</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Блок Услуги (Services) -->
+    <section id="services" class="services">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Мои услуги</h2>
+            <p>Выбери идеальный объем и эффект для своего взгляда</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Карточка 1 -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-image">
+                    <img src="images/1d.jpg" alt="Классическое наращивание">
+                </div>
+                <div class="service-info">
+                    <h3>Классика</h3>
+                    <p class="service-desc">Естественный эффект, заполнение каждой здоровой реснички. Идеально на каждый день.</p>
+                    <div class="service-meta">
+                        <span class="price">2 000 ₽</span>
+                        <span class="duration">⏱ 1.5 ч.</span>
+                    </div>
+                    <button class="btn-card">Выбрать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-image">
+                    <img src="images/2d.png" alt="2D Наращивание">
+                </div>
+                <div class="service-info">
+                    <h3>Объем 2D</h3>
+                    <p class="service-desc">Две невесомые реснички на одну свою. Добавляет густоты и делает взгляд более выразительным.</p>
+                    <div class="service-meta">
+                        <span class="price">2 500 ₽</span>
+                        <span class="duration">⏱ 2 ч.</span>
+                    </div>
+                    <button class="btn-card">Выбрать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-image">
+                    <img src="images/photo4.jpg" alt="3D Наращивание">
+                </div>
+                <div class="service-info">
+                    <h3>Объем 3D / Эффекты</h3>
+                    <p class="service-desc">Роскошный объем. Трендовые эффекты: Лучики, Ким, Аниме, Мокрый эффект.</p>
+                    <div class="service-meta">
+                        <span class="price">3 000 ₽</span>
+                        <span class="duration">⏱ 2.5 ч.</span>
+                    </div>
+                    <button class="btn-card">Выбрать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок Курсы и Обучение (Courses & Form) -->
+    <!-- Новая премиальная секция Обучения (Editorial Layout) -->
+    <section id="courses" class="courses-section">
+        
+        <!-- 1. Заголовок секции -->
+        <div class="courses-title-block" data-aos="fade-up">
+            <span class="sub-title">Обучение</span>
+            <h2>Освой прибыльную профессию с нуля</h2>
+            <p class="courses-main-desc">
+                Мои курсы — это максимум практики, поддержка после обучения и выдача именных дипломов.
+            </p>
+        </div>
+
+        <!-- 2. Симметричная сетка карточек курсов -->
+        <div class="courses-cards-container">
+            
+            <!-- Курс 1 -->
+            <div class="course-premium-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-number">01</div>
+                <h3>Lashmaker с нуля</h3>
+                <span class="course-tag">Базовый курс</span>
+                <p class="course-card-desc">Теория + постановка руки + отработка на 2-х моделях. Классика и 2D объем. Идеальный старт в профессии.</p>
+                <div class="course-card-footer">
+                    <span class="card-price">12 000 ₽</span>
+                    <span class="card-duration">⏱ 2 дня практики</span>
+                </div>
+            </div>
+
+            <!-- Курс 2 -->
+            <div class="course-premium-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-number">02</div>
+                <h3>Идеальный 2D/3D и тренды</h3>
+                <span class="course-tag">Повышение</span>
+                <p class="course-card-desc">Сложное моделирование, ряды, скоростные техники. Трендовые эффекты: Лучи, Ким, Мокрый эффект.</p>
+                <div class="course-card-footer">
+                    <span class="card-price">15 000 ₽</span>
+                    <span class="card-duration">⏱ 1 день прокачки</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 3. Широкоформатный панорамный баннер сертификатов (Editorial Banner) -->
+        <div class="courses-wide-banner" data-aos="zoom-in">
+            <img src="images/certificate.png" alt="Сертификаты MaryamLash">
+            <div class="banner-glass-overlay">
+                <h3>Твой будущий именной диплом</h3>
+                <p>После успешной сдачи экзамена ты получишь сертификат, подтверждающий квалификацию.</p>
+            </div>
+        </div>
+
+        <!-- 4. Просторная центрированная форма записи -->
+        <div class="courses-form-container" data-aos="fade-up">
+            <div class="luxury-form-card">
+                <h3>Записаться на обучение</h3>
+                <p>Оставь свои контакты, и мы свяжемся с тобой для обсуждения свободных дат и бронирования места.</p>
+                
+                <form id="tg-form" class="horizontal-form">
+                    <div class="form-inputs-row">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Твое имя</label>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="tel" id="phone" required placeholder=" ">
+                            <label for="phone">Номер телефона</label>
+                        </div>
+
+                        <div class="input-group">
+                            <select id="course-select" required>
+                                <option value="" disabled selected hidden>Выбери курс</option>
+                                <option value="Lashmaker с нуля">Lashmaker с нуля</option>
+                                <option value="Повышение квалификации">Идеальный 2D/3D</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary form-submit-btn">Отправить заявку</button>
+                </form>
+                
+                <!-- Окно успеха внутри формы -->
+                <div id="success-msg" class="success-message">
+                    <h4>Заявка принята! ✨</h4>
+                    <p>Я свяжусь с тобой в ближайшее время.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+<!-- Блок Портфолио (Portfolio) -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Портфолио</h2>
+            <p>Реальные работы мастера MaryamLash</p>
+        </div>
+
+        <!-- Кнопки фильтрации -->
+        <div class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
+            <button class="filter-btn active" data-filter="all">Все работы</button>
+            <button class="filter-btn" data-filter="classic">Классика</button>
+            <button class="filter-btn" data-filter="volume">Объемы</button>
+            <button class="filter-btn" data-filter="lamination">Ламинирование</button>
+        </div>
+
+        <!-- Сетка картинок -->
+        <div class="portfolio-grid" data-aos="fade-up" data-aos-delay="200">
+            <!-- Работа 1 -->
+            <div class="portfolio-item" data-category="classic">
+                <img src="https://i.pinimg.com/564x/41/cc/03/41cc0332f143c7b74f3ff5952f41b31a.jpg" alt="Классическое наращивание">
+                <div class="portfolio-overlay">
+                    <span>Классика (эффект туши)</span>
+                </div>
+            </div>
+
+            <!-- Работа 2 -->
+            <div class="portfolio-item" data-category="volume">
+                <img src="https://i.pinimg.com/564x/16/be/e4/16bee43c0807b5db30cc9e359cf956df.jpg" alt="Объемное наращивание">
+                <div class="portfolio-overlay">
+                    <span>Объем 2D (лисий эффект)</span>
+                </div>
+            </div>
+
+            <!-- Работа 3 -->
+            <div class="portfolio-item" data-category="lamination">
+                <img src="https://i.pinimg.com/564x/87/67/4a/87674a2b90159f8a379103e5c9b63a68.jpg" alt="Ламинирование ресниц">
+                <div class="portfolio-overlay">
+                    <span>Ламинирование + окрашивание</span>
+                </div>
+            </div>
+
+            <!-- Работа 4 -->
+            <div class="portfolio-item" data-category="volume">
+                <img src="https://i.pinimg.com/564x/93/ea/b1/93eab196195724653e070d6ccb27e8a9.jpg" alt="Объемное наращивание">
+                <div class="portfolio-overlay">
+                    <span>Объем 3D (мокрый эффект)</span>
+                </div>
+            </div>
+
+            <!-- Работа 5 -->
+            <div class="portfolio-item" data-category="classic">
+                <img src="https://i.pinimg.com/564x/1f/26/bc/1f26bca13a29026405230919df4eb08a.jpg" alt="Классика">
+                <div class="portfolio-overlay">
+                    <span>Классика (беличьей эффект)</span>
+                </div>
+            </div>
+
+            <!-- Работа 6 -->
+            <div class="portfolio-item" data-category="lamination">
+                <img src="https://i.pinimg.com/564x/4e/d8/56/4ed8563c6b22b10a1490218ef864c3c3.jpg" alt="Ламинирование">
+                <div class="portfolio-overlay">
+                    <span>Ламинирование ресниц и бровей</span>
+                </div>
+            </div>
+
+            <!-- Работа 7 -->
+            <div class="portfolio-item" data-category="classic">
+                <img src="https://i.pinimg.com/564x/1f/26/bc/1f26bca13a29026405230919df4eb08a.jpg" alt="Классика">
+                <div class="portfolio-overlay">
+                    <span>Классика (беличьей эффект)</span>
+                </div>
+            </div>
+
+            <!-- Работа 8 -->
+            <div class="portfolio-item" data-category="classic">
+                <img src="https://i.pinimg.com/564x/1f/26/bc/1f26bca13a29026405230919df4eb08a.jpg" alt="Классика">
+                <div class="portfolio-overlay">
+                    <span>Классика (беличьей эффект)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            
+
+    <!-- Подвал сайта (Footer / Контакты) -->
+    <footer id="contacts" class="site-footer">
+        <div class="footer-container">
+            
+            <!-- Колонка 1: О нас -->
+            <div class="footer-col" data-aos="fade-up">
+                <a href="#" class="footer-logo">MaryamLash</a>
+                <p class="footer-about">
+                    Профессиональное оформление взгляда в уютной атмосфере. Подчеркиваю твою естественную красоту.
+                </p>
+                <div class="footer-socials">
+                <!-- WhatsApp -->
+                    <a href="https://wa.me/79991234567" target="_blank" aria-label="WhatsApp">
+                        <i class='bx bxl-whatsapp'></i>
+                    </a>
+                <!-- Telegram -->
+                    <a href="https://t.me/@mrmdlbvv" target="_blank" aria-label="Telegram">
+                         <i class='bx bxl-telegram'></i>
+                    </a>
+                <!-- Instagram -->
+                     <a href="https://www.instagram.com/lashmaker_mrmdlbv?igsh=ZmZneWpkNmNqN2Rp" target="_blank" aria-label="Instagram">
+                          <i class='bx bxl-instagram'></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Колонка 2: Контакты -->
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <h3>Контакты</h3>
+                <ul class="footer-contacts-list">
+                    <li>📍 Новосибирск, 3-й Крашенинникова пер., 3/1</li>
+                    <li>📞 <a href="tel:+79513997515">+7 (951) 399-75-15</a></li>
+                    <li>✉️ <a href="mailto:info@maryamlash.ru">info@maryamlash.ru</a></li>
+                    <li>⏱ Ежедневно: с 10:00 до 21:00</li>
+                </ul>
+            </div>
+
+            <!-- Колонка 3: Навигация -->
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h3>Навигация</h3>
+                <ul class="footer-nav-list">
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#services">Услуги и цены</a></li>
+                    <li><a href="#portfolio">Наши работы</a></li>
+                    <li><a href="#courses">Курсы обучения</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Копирайт в самом низу -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 MaryamLash. Все права защищены. Разработано с любовью.</p>
+        </div>
+    </footer>
+
+    <!-- Библиотека AOS (оставляем через CDN для простоты) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Наш модульный JS -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
