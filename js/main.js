@@ -2,6 +2,7 @@ import TelegramForm from './TelegramForm.js';
 import PortfolioFilter from './PortfolioFilter.js';
 // 1. Импортируем класс мобильного меню
 import MobileMenu from './MobileMenu.js';
+import CourseToggle from './CourseToggle.js';
 
 document.addEventListener('DOMContentLoaded', () => {
     
@@ -22,4 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 2. Инициализируем мобильное меню
     const mobileMenu = new MobileMenu('hamburger', 'nav-links');
+    
+    const courseToggle = new CourseToggle('.course-premium-card');
 });

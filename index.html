@@ -16,56 +16,61 @@
     <!-- Подключение профессиональных иконок Boxicons -->
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
 </head>
 <body>
 
     <!-- Навигация -->
     <header class="header">
-        <a href="#" class="logo">MaryamLash</a>
+        <div class="header-container">
+            <a href="#" class="logo">Maryam<span>Lash</span></a>
         
-        <!-- Меню ссылок (добавили ID) -->
-        <nav class="nav-links" id="nav-links">
-            <a href="#about">Обо мне</a>
-            <a href="#services">Прайс</a>
-            <a href="#courses">Обучение</a>
-            <a href="#portfolio">Портфолио</a>
-            <a href="#contacts">Контакты</a>
-            <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary mobile-only-btn" target="_blank">Записаться</a>
-        </nav>
+            <!-- Меню ссылок -->
+            <nav class="nav-links" id="nav-links">
+                <a href="#about">Обо мне</a>
+                <a href="#services">Прайс</a>
+                <a href="#courses">Обучение</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#contacts">Контакты</a>
+                <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary mobile-only-btn" target="_blank">Записаться</a>
+            </nav>
 
-        <div class="header-actions">
-            <!-- Кнопка записи для десктопа (скроется на мобильных) -->
-            <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary nav-btn" target="_blank">Записаться</a>
+            <div class="header-actions">
+                <!-- Кнопка записи для десктопа (скроется на мобильных) -->
+                <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary nav-btn" target="_blank">Записаться</a>
             
-            <!-- Кнопка Гамбургера (3 полоски) -->
-            <button class="hamburger" id="hamburger" aria-label="Открыть меню">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-        </div>
+                <!-- Кнопка Гамбургера (3 полоски) -->
+                <button class="hamburger" id="hamburger" aria-label="Открыть меню">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div> <!-- Контейнер закрывается строго ТУТ (после всех элементов шапки) -->
     </header>
 
     <!-- Главный экран (Hero Section) -->
     <section class="hero">
-        <!-- Декоративный анимированный круг на фоне -->
-        <div class="bg-shape"></div>
-        
-        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
-            <h1>Идеальный взгляд <br><span>без туши на 6 недель</span></h1>
-            <p>Профессиональное наращивание ресниц и обучение мастеров с нуля. Индивидуальный подход к твоей анатомии глаз.</p>
+        <div class="hero-container">
+            <!-- Декоративный светящийся круг теперь ВНУТРИ контейнера, чтобы не улетал при масштабе -->
+            <div class="bg-shape"></div>
             
-            <div class="hero-buttons">
-                <!-- Ссылка на DIKIDI -->
-                <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary" target="_blank">Онлайн-запись</a>
-                <a href="#courses" class="btn-secondary">Стать мастером</a>
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1>Идеальный взгляд <br><span>без туши на 6 недель</span></h1>
+                <p>Профессиональное наращивание ресниц и обучение мастеров с нуля. Индивидуальный подход к твоей анатомии глаз.</p>
+                
+                <div class="hero-buttons">
+                    <!-- Ссылка на DIKIDI -->
+                    <a href="https://dikidi.net/2031899?p=1.pi-ssm" class="btn-primary" target="_blank">Онлайн-запись</a>
+                    <a href="#courses" class="btn-secondary">Стать мастером</a>
+                </div>
             </div>
-        </div>
 
-        <div class="hero-image" data-aos="fade-left" data-aos-duration="1200">
-            <!-- Заглушка для фото мастера или красивого глаза -->
-            <img src="images/marya.jpg" alt="Наращивание ресниц MaryamLash">
-        </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1200">
+                <img src="images/marya.jpg" alt="Наращивание ресниц MaryamLash">
+            </div>
+        </div> <!-- Контейнер закрывается строго ТУТ (после контента первого экрана) -->
     </section>
     
     <!-- Блок Обо мне (About Me) -->
@@ -74,8 +79,10 @@
             
             <!-- Левая колонка: Фото мастера в процессе или портрет -->
             <div class="about-image" data-aos="fade-right">
-                <!-- Замени на реальное фото процесса работы, например images/about-work.jpg -->
-                <img src="images/marya.png" alt="Мастер Марьям за работой">
+                <video autoplay muted loop playsinline class="about-video">
+                    <source src="images/video.mp4" type="video/mp4">
+                    Твой браузер не поддерживает видео.
+                </video>
                 <div class="experience-badge">
                     <span>5+ лет</span>
                     <p>Опыта работы</p>
@@ -92,17 +99,17 @@
                 </p>
                 
                 <p class="about-text">
-                    В своей работе я использую только премиальные, гипоаллергенные материалы и стерильные инструменты. Каждое моделирование подбираю индивидуально под твою форму глаз, учитывая направление роста ресниц и их состояние.
+                    В своей работе я использую только премиальные, качественные материалы и стерильные инструменты. Каждое моделирование подбираю индивидуально под твою форму глаз, учитывая направление роста ресниц и их состояние.
                 </p>
 
                 <!-- Статистика / Достижения -->
                 <div class="about-stats">
                     <div class="stat-item">
-                        <h3>1000+</h3>
+                        <h3>500+</h3>
                         <p>Довольных клиентов</p>
                     </div>
                     <div class="stat-item">
-                        <h3>10</h3>
+                        <h3>5</h3>
                         <p>Дипломов и курсов</p>
                     </div>
                     <div class="stat-item">
@@ -135,7 +142,7 @@
                         <span class="price">2 000 ₽</span>
                         <span class="duration">⏱ 1.5 ч.</span>
                     </div>
-                    <button class="btn-card">Выбрать</button>
+                    <a href="https://dikidi.net/2031899?p=2.pi-ssm-si-sd&m=4359461&s=21939845" target="_blank" class="btn-card">Выбрать</a>
                 </div>
             </div>
 
@@ -148,10 +155,10 @@
                     <h3>Объем 2D</h3>
                     <p class="service-desc">Две невесомые реснички на одну свою. Добавляет густоты и делает взгляд более выразительным.</p>
                     <div class="service-meta">
-                        <span class="price">2 500 ₽</span>
+                        <span class="price">2 200 ₽</span>
                         <span class="duration">⏱ 2 ч.</span>
                     </div>
-                    <button class="btn-card">Выбрать</button>
+                    <a href="https://dikidi.net/2031899?p=2.pi-ssm-si&s=21939915" target="_blank" class="btn-card">Выбрать</a>
                 </div>
             </div>
 
@@ -164,17 +171,16 @@
                     <h3>Объем 3D / Эффекты</h3>
                     <p class="service-desc">Роскошный объем. Трендовые эффекты: Лучики, Ким, Аниме, Мокрый эффект.</p>
                     <div class="service-meta">
-                        <span class="price">3 000 ₽</span>
+                        <span class="price">2 500 ₽</span>
                         <span class="duration">⏱ 2.5 ч.</span>
                     </div>
-                    <button class="btn-card">Выбрать</button>
+                    <a href="https://dikidi.net/2031899?p=2.pi-ssm-si&s=21939937" target="_blank" class="btn-card">Выбрать</a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Блок Курсы и Обучение (Courses & Form) -->
-    <!-- Новая премиальная секция Обучения (Editorial Layout) -->
     <section id="courses" class="courses-section">
         
         <!-- 1. Заголовок секции -->
@@ -182,11 +188,11 @@
             <span class="sub-title">Обучение</span>
             <h2>Освой прибыльную профессию с нуля</h2>
             <p class="courses-main-desc">
-                Мои курсы — это максимум практики, поддержка после обучения и выдача именных дипломов.
+                Мои авторские курсы — это максимум практики, поддержка после обучения и выдача именных сертификатов.
             </p>
         </div>
 
-        <!-- 2. Симметричная сетка карточек курсов -->
+        <!-- 2. Симметричная сетка карточек курсов с выпадающей программой -->
         <div class="courses-cards-container">
             
             <!-- Курс 1 -->
@@ -194,32 +200,93 @@
                 <div class="card-number">01</div>
                 <h3>Lashmaker с нуля</h3>
                 <span class="course-tag">Базовый курс</span>
-                <p class="course-card-desc">Теория + постановка руки + отработка на 2-х моделях. Классика и 2D объем. Идеальный старт в профессии.</p>
+                <p class="course-card-desc">Теория + постановка руки + отработка на 2-ух моделях. Классика и объемы 2D/3D. Идеальный старт в профессии.</p>
+                
+                <!-- Кнопка раскрытия программы -->
+                <button class="course-toggle-btn">
+                    <span>Подробнее о программе</span>
+                    <i class='bx bx-chevron-down'></i>
+                </button>
+
+                <!-- Выпадающий блок программы -->
+                <div class="course-program-collapse">
+                    <div class="collapse-content">
+                        <div class="program-details">
+                            <h4>План обучения по дням:</h4>
+                            <ul>
+                                <li><strong>День 1: Теория & Постановка руки</strong>
+                                    <p>Строение ресниц, фазы роста, разбор инструментов и клеев. Санитария. Постановка пальцев и пинцета. Тренировка на спонжах. Практика на манекене.</p>
+                                </li>
+                                <li><strong>День 2: Практика на моделях</strong>
+                                    <p>Моделирование эффектов (Лиса, Белка, Натуральный эффект). Подготовка глаз к процедуре. Отработка классического наращивания на 1-й модели под контролем мастера.</p>
+                                </li>
+                                <li><strong>День 3: Объемы & Экзамен</strong>
+                                    <p>Техники формирования пучков 2D/3D. Работа со сложными ресницами. Отработка 2D объема на 2-й модели. Сдача работы, разбор ошибок и вручение сертификата.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="course-card-footer">
-                    <span class="card-price">12 000 ₽</span>
-                    <span class="card-duration">⏱ 2 дня практики</span>
+                    <span class="card-price">15 000 ₽</span>
+                    <span class="card-duration">⏱ 3 дня практики</span>
                 </div>
             </div>
 
             <!-- Курс 2 -->
             <div class="course-premium-card" data-aos="fade-up" data-aos-delay="200">
                 <div class="card-number">02</div>
-                <h3>Идеальный 2D/3D и тренды</h3>
-                <span class="course-tag">Повышение</span>
-                <p class="course-card-desc">Сложное моделирование, ряды, скоростные техники. Трендовые эффекты: Лучи, Ким, Мокрый эффект.</p>
+                <h3>Идеальный 2D/3D: скорость и тренды</h3>
+                <span class="course-tag">Повышение квалификации</span>
+                <p class="course-card-desc">Чистые объёмы 2D/3D, идеальные ряды, современное моделирование и трендовые эффекты. Отработка техники и увеличение скорости работы без потери качества.</p>
+                
+                <!-- Кнопка раскрытия программы -->
+                <button class="course-toggle-btn">
+                    <span>Подробнее о программе</span>
+                    <i class='bx bx-chevron-down'></i>
+                </button>
+
+                <!-- Выпадающий блок программы -->
+                <div class="course-program-collapse">
+                    <div class="collapse-content">
+                        <div class="program-details">
+                            <h4>План обучения:</h4>
+                            <ul>
+                                <li><strong>Идеальная техника</strong>
+                                    <p>Формирование пучков 2D/3D. Работа с рядами, направлением и отступами. Чистая линия без склеек и перегруза.</p>
+                                </li>
+                                <li><strong>Моделирование & тренды</strong>
+                                    <p>Подбор эффекта под глаза клиента. Лучики, мокрый эффект, Anime. Работа с изгибами L, M, C, D и их сочетаниями.</p>
+                                </li>
+                                <li><strong>Практика & Скорость</strong>
+                                    <p>Отработка на модели. Постановка руки, оптимизация этапов работы и техники, которые помогают выполнять объём быстрее.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="course-card-footer">
-                    <span class="card-price">15 000 ₽</span>
-                    <span class="card-duration">⏱ 1 день прокачки</span>
+                    <span class="card-price">7 000 ₽</span>
+                    <span class="card-duration">⏱ 1 день практики</span>
                 </div>
             </div>
 
         </div>
 
-        <!-- 3. Широкоформатный панорамный баннер сертификатов (Editorial Banner) -->
+        <!-- 3. Широкоформатный панорамный баннер сертификатов (С поддержкой мобильной версии) -->
         <div class="courses-wide-banner" data-aos="zoom-in">
-            <img src="images/certificate.png" alt="Сертификаты MaryamLash">
+            <picture>
+                <!-- Эта картинка загрузится ТОЛЬКО на телефонах (один диплом крупным планом) -->
+                <source media="(max-width: 768px)" srcset="images/certificate-mobile.webp">
+                
+                <!-- Эта картинка загрузится на ПК (оба диплома панорамно) -->
+                <img src="images/certificate.webp" alt="Сертификаты MaryamLash">
+            </picture>
+            
             <div class="banner-glass-overlay">
-                <h3>Твой будущий именной диплом</h3>
+                <h3>Твой будущий именной сертификат</h3>
                 <p>После успешной сдачи экзамена ты получишь сертификат, подтверждающий квалификацию.</p>
             </div>
         </div>
@@ -264,7 +331,7 @@
 
     </section>
 
-<!-- Блок Портфолио (Portfolio) -->
+    <!-- Блок Портфолио (Portfolio) -->
     <section id="portfolio" class="portfolio">
         <div class="section-title" data-aos="fade-up">
             <h2>Портфолио</h2>
@@ -283,7 +350,7 @@
         <div class="portfolio-grid" data-aos="fade-up" data-aos-delay="200">
             <!-- Работа 1 -->
             <div class="portfolio-item" data-category="classic">
-                <img src="https://i.pinimg.com/564x/41/cc/03/41cc0332f143c7b74f3ff5952f41b31a.jpg" alt="Классическое наращивание">
+                <img src="images/photo7.jpg" alt="Классическое наращивание">
                 <div class="portfolio-overlay">
                     <span>Классика (эффект туши)</span>
                 </div>
@@ -291,7 +358,7 @@
 
             <!-- Работа 2 -->
             <div class="portfolio-item" data-category="volume">
-                <img src="https://i.pinimg.com/564x/16/be/e4/16bee43c0807b5db30cc9e359cf956df.jpg" alt="Объемное наращивание">
+                <img src="images/photo8.jpg" alt="Объемное наращивание">
                 <div class="portfolio-overlay">
                     <span>Объем 2D (лисий эффект)</span>
                 </div>
@@ -299,7 +366,7 @@
 
             <!-- Работа 3 -->
             <div class="portfolio-item" data-category="lamination">
-                <img src="https://i.pinimg.com/564x/87/67/4a/87674a2b90159f8a379103e5c9b63a68.jpg" alt="Ламинирование ресниц">
+                <img src="images/photo3.jpg" alt="Ламинирование ресниц">
                 <div class="portfolio-overlay">
                     <span>Ламинирование + окрашивание</span>
                 </div>
@@ -307,7 +374,7 @@
 
             <!-- Работа 4 -->
             <div class="portfolio-item" data-category="volume">
-                <img src="https://i.pinimg.com/564x/93/ea/b1/93eab196195724653e070d6ccb27e8a9.jpg" alt="Объемное наращивание">
+                <img src="images/photo5.jpg" alt="Объемное наращивание">
                 <div class="portfolio-overlay">
                     <span>Объем 3D (мокрый эффект)</span>
                 </div>
@@ -315,7 +382,7 @@
 
             <!-- Работа 5 -->
             <div class="portfolio-item" data-category="classic">
-                <img src="https://i.pinimg.com/564x/1f/26/bc/1f26bca13a29026405230919df4eb08a.jpg" alt="Классика">
+                <img src="images/photo11.jpg" alt="Классика">
                 <div class="portfolio-overlay">
                     <span>Классика (беличьей эффект)</span>
                 </div>
@@ -323,7 +390,7 @@
 
             <!-- Работа 6 -->
             <div class="portfolio-item" data-category="lamination">
-                <img src="https://i.pinimg.com/564x/4e/d8/56/4ed8563c6b22b10a1490218ef864c3c3.jpg" alt="Ламинирование">
+                <img src="images/photo6.jpg" alt="Ламинирование">
                 <div class="portfolio-overlay">
                     <span>Ламинирование ресниц и бровей</span>
                 </div>
@@ -331,7 +398,7 @@
 
             <!-- Работа 7 -->
             <div class="portfolio-item" data-category="classic">
-                <img src="https://i.pinimg.com/564x/1f/26/bc/1f26bca13a29026405230919df4eb08a.jpg" alt="Классика">
+                <img src="images/photo9.jpg" alt="Классика">
                 <div class="portfolio-overlay">
                     <span>Классика (беличьей эффект)</span>
                 </div>
@@ -339,15 +406,13 @@
 
             <!-- Работа 8 -->
             <div class="portfolio-item" data-category="classic">
-                <img src="https://i.pinimg.com/564x/1f/26/bc/1f26bca13a29026405230919df4eb08a.jpg" alt="Классика">
+                <img src="images/photo2.jpg" alt="Классика">
                 <div class="portfolio-overlay">
                     <span>Классика (беличьей эффект)</span>
                 </div>
             </div>
         </div>
     </section>
-
-            
 
     <!-- Подвал сайта (Footer / Контакты) -->
     <footer id="contacts" class="site-footer">
@@ -360,15 +425,15 @@
                     Профессиональное оформление взгляда в уютной атмосфере. Подчеркиваю твою естественную красоту.
                 </p>
                 <div class="footer-socials">
-                <!-- WhatsApp -->
-                    <a href="https://wa.me/79991234567" target="_blank" aria-label="WhatsApp">
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/79513997515" target="_blank" aria-label="WhatsApp">
                         <i class='bx bxl-whatsapp'></i>
                     </a>
-                <!-- Telegram -->
-                    <a href="https://t.me/@mrmdlbvv" target="_blank" aria-label="Telegram">
+                    <!-- Telegram -->
+                    <a href="https://t.me/mrmdlbvv" target="_blank" aria-label="Telegram">
                          <i class='bx bxl-telegram'></i>
                     </a>
-                <!-- Instagram -->
+                    <!-- Instagram -->
                      <a href="https://www.instagram.com/lashmaker_mrmdlbv?igsh=ZmZneWpkNmNqN2Rp" target="_blank" aria-label="Instagram">
                           <i class='bx bxl-instagram'></i>
                     </a>
@@ -379,10 +444,10 @@
             <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
                 <h3>Контакты</h3>
                 <ul class="footer-contacts-list">
-                    <li>📍 Новосибирск, 3-й Крашенинникова пер., 3/1</li>
+                    <li>📍 Новосибирск, 3-й пер. Крашенинникова, 3/1</li>
                     <li>📞 <a href="tel:+79513997515">+7 (951) 399-75-15</a></li>
-                    <li>✉️ <a href="mailto:info@maryamlash.ru">info@maryamlash.ru</a></li>
-                    <li>⏱ Ежедневно: с 10:00 до 21:00</li>
+                    <li>✉️ <a href="mailto:maryam.adelbieva@mail.ru">maryam.adelbieva@mail.ru</a></li>
+                    <li>⏱ Ежедневно: с 10:00 до 20:00</li>
                 </ul>
             </div>
 
