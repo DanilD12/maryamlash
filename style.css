@@ -69,15 +69,23 @@ h1, h2, h3 {
 }
 
 .logo {
-    font-family: 'Cormorant Garamond', serif; /* Роскошный модный шрифт */
-    font-size: 36px;                          /* Увеличили размер */
-    font-weight: 600;
-    letter-spacing: 1.5px;
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    color: var(--text-dark);
-    cursor: pointer;
     z-index: 1001;
     transition: all 0.3s ease;
+}
+
+.logo img {
+    height: 60px;       /* Оптимальная высота логотипа на компьютерах */
+    width: auto;        /* Ширина подстраивается автоматически, сохраняя пропорции */
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+    transform: scale(1.04);
 }
 
 .logo span {
@@ -85,10 +93,6 @@ h1, h2, h3 {
     font-style: italic;
     font-weight: 400;
     margin-left: 3px;
-}
-
-.logo:hover {
-    transform: scale(1.02);
 }
 
 .nav-links {
@@ -1026,13 +1030,16 @@ h1, h2, h3 {
     flex: 1;
 }
 
-.footer-logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    color: #F9F6F0;
-    text-decoration: none;
-    display: inline-block;
-    margin-bottom: 20px;
+.footer-logo img {
+    height: 70px;       /* Оптимальная высота логотипа на компьютерах */
+    width: auto;        /* Ширина подстраивается автоматически, сохраняя пропорции */
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.footer-logo:hover img {
+    opacity: 1;
 }
 
 .footer-about {
@@ -1179,11 +1186,9 @@ h1, h2, h3 {
         transition: opacity 0.3s ease, visibility 0.3s ease;
     }
 
-    /* Добавляем плавность появления логотипу при закрытии меню */
-    .logo {
-        font-size: 26px !important;
-        flex-shrink: 1; /* Позволяем логотипу уступать место */
-        transition: opacity 0.3s ease, visibility 0.3s ease;
+   .logo img {
+        height: 30px !important; /* Уменьшаем высоту на телефонах, чтобы было просторно */
+        width: auto !important;
     }
     
     .hamburger:focus {
@@ -1236,7 +1241,6 @@ h1, h2, h3 {
         color: var(--accent);
     }
 
-    /* Фикс №2: Явно переопределяем шрифт Montserrat для кнопки внутри меню */
     .mobile-only-btn {
         display: block !important;
         align-self: stretch !important;
